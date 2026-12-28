@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T03:17:12.697Z",
+  "checkedAt": "2026-12-28T12:24:55.796Z",
   "overall": "unknown",
   "producer": {
     "repo": "orviohq/orvio",
     "revision": "2ea7edb706702b554007e2a345075f5ff688deb7",
-    "runId": "52215664808",
+    "runId": "52294386172",
     "workflow": "status"
   },
   "components": {
     "websiteStatic": {
       "state": "operational",
       "detail": "static asset served",
-      "latencyMs": 568
+      "latencyMs": 268
     },
     "websiteFunctional": {
       "state": "unknown",
-      "detail": "latest production run stale (run 52190518700, main@2ea7edb, 2026-12-27T23:54:22Z); historical conclusion: failure"
+      "detail": "latest production run stale (run 52238730732, main@2ea7edb, 2026-12-28T06:25:51Z); historical conclusion: success"
     },
     "shareApiRead": {
       "state": "reachable",
       "detail": "request validation answered (404); storage not probed",
-      "latencyMs": 153
+      "latencyMs": 261
     },
     "transcription": {
       "state": "not_monitored",
@@ -29,14 +29,6 @@
     }
   },
   "history": [
-    {
-      "checkedAt": "2026-11-24T07:05:53.112Z",
-      "overall": "unknown",
-      "latencyMs": {
-        "websiteStatic": 95,
-        "shareApiRead": 193
-      }
-    },
     {
       "checkedAt": "2026-11-24T19:05:24.640Z",
       "overall": "unknown",
@@ -795,6 +787,14 @@
       "latencyMs": {
         "websiteStatic": 568,
         "shareApiRead": 153
+      }
+    },
+    {
+      "checkedAt": "2026-12-28T12:24:55.796Z",
+      "overall": "unknown",
+      "latencyMs": {
+        "websiteStatic": 268,
+        "shareApiRead": 261
       }
     }
   ]
